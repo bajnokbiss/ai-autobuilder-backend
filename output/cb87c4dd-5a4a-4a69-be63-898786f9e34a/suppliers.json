@@ -1,0 +1,16 @@
+[
+  {
+    "productId": "p1",
+    "supplier": "MockSupplier Inc.",
+    "priceUSD": 10,
+    "shipDays": 10,
+    "link": "https://example.com/mock-supplier"
+  },
+  {
+    "productId": "p2",
+    "supplier": "MockSupplier Inc.",
+    "priceUSD": 10,
+    "shipDays": 10,
+    "link": "https://example.com/mock-supplier"
+  }
+]

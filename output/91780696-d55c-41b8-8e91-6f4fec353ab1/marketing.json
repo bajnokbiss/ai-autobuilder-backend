@@ -1,0 +1,24 @@
+{
+  "ads": [
+    {
+      "platform": "facebook",
+      "text": "🔥 Pet accessories Pro Kit – Limited stock, order today!"
+    },
+    {
+      "platform": "google",
+      "text": "Pet accessories Pro Kit – Best deal in Kit."
+    },
+    {
+      "platform": "facebook",
+      "text": "🔥 Pet accessories Deluxe Set – Limited stock, order today!"
+    },
+    {
+      "platform": "google",
+      "text": "Pet accessories Deluxe Set – Best deal in Set."
+    }
+  ],
+  "imagePrompts": [
+    "High quality product photo of Pet accessories Pro Kit, white background, ecommerce, studio light.",
+    "High quality product photo of Pet accessories Deluxe Set, white background, ecommerce, studio light."
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "p1",
+    "title": "Pet accessories Pro Kit",
+    "description": "High quality pet accessories starter kit.",
+    "price": "$29.99",
+    "margin": 0.5,
+    "sku": "SKU-P1",
+    "type": "Kit",
+    "tags": "autobuilder,mock",
+    "image": ""
+  },
+  {
+    "id": "p2",
+    "title": "Pet accessories Deluxe Set",
+    "description": "Complete pet accessories set with extras.",
+    "price": "$49.99",
+    "margin": 0.55,
+    "sku": "SKU-P2",
+    "type": "Set",
+    "tags": "autobuilder,mock",
+    "image": ""
+  }
+]

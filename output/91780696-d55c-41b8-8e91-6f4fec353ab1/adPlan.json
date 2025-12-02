@@ -1,0 +1,9 @@
+{
+  "dailyBudget": 20,
+  "channels": [
+    "facebook",
+    "google"
+  ],
+  "recommendedBid": 1,
+  "mainProductId": "p1"
+}

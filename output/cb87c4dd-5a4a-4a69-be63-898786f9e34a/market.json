@@ -1,0 +1,14 @@
+{
+  "niche": "pet accessories",
+  "trends": [
+    {
+      "term": "pet accessories premium",
+      "momentum": "rising"
+    },
+    {
+      "term": "pet accessories bundle",
+      "momentum": "steady"
+    }
+  ],
+  "note": "Mock market research data"
+}

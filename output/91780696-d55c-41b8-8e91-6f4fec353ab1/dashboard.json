@@ -1,0 +1,15 @@
+{
+  "metrics": [
+    "revenue",
+    "ad_spend",
+    "orders",
+    "conversion_rate"
+  ],
+  "example": {
+    "date": "2025-01-01",
+    "revenue": 120,
+    "ad_spend": 30,
+    "orders": 8,
+    "conversion_rate": 0.035
+  }
+}

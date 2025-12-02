@@ -1,0 +1,3 @@
+Handle,Title,Body (HTML),Vendor,Type,Tags,Published,Option1 Name,Option1 Value,Variant Price,Variant SKU,Image Src
+pet-accessories-pro-kit,"Pet accessories Pro Kit","High quality pet accessories starter kit.",AutoBuilder,Kit,autobuilder,mock,TRUE,Title,Default,29.99,SKU-P1,
+pet-accessories-deluxe-set,"Pet accessories Deluxe Set","Complete pet accessories set with extras.",AutoBuilder,Set,autobuilder,mock,TRUE,Title,Default,49.99,SKU-P2,
